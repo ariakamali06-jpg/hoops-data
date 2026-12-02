@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T01:06:56.053033+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-02T01:16:28.452331+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,32 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-c4e7ca42d8bc",
+      "title": "مدیر تیم باتسام: گسترش مخاطبان بسکتبال بانوان در مشهد محدودیت‌هایی دارد",
+      "summary": "مدیر تیم بسکتبال بانوان باتسام مشهد با اشاره به استقبال تماشاگران از مسابقات این تیم و تکمیل ظرفیت سالن خانه بسکتبال در بازی‌های خانگی، گفت: عدم تبلیغات میدانی و بیلبورد در سطح شهر، عدم پخش تلویزیونی و محدودیت حضور آقایان در سالن مسابقات از موانع گسترش مخاطبان این رشته در مشهد است.",
+      "url": "https://www.isna.ir/news/1405091007268/%D9%85%D8%AF%DB%8C%D8%B1-%D8%AA%DB%8C%D9%85-%D8%A8%D8%A7%D8%AA%D8%B3%D8%A7%D9%85-%DA%AF%D8%B3%D8%AA%D8%B1%D8%B4-%D9%85%D8%AE%D8%A7%D8%B7%D8%A8%D8%A7%D9%86-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%AF%D8%B1-%D9%85%D8%B4%D9%87%D8%AF-%D9%85%D8%AD%D8%AF%D9%88%D8%AF%DB%8C%D8%AA-%D9%87%D8%A7%DB%8C%DB%8C",
+      "imageUrl": "https://cdn.isna.ir/d/2026/08/29/4/63954224.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "استان‌ها > خراسان رضوی",
+      "publishedAt": "2026-12-02T00:16:00+00:00"
+    },
+    {
+      "id": "bbc-a2cc0573f5f2",
+      "title": "Knicks fail to confirm if they will visit Trump at White House",
+      "summary": "The New York Knicks fail to confirm whether they will become the first NBA champions to visit the White House during Donald Trump's presidential terms.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/ckedq6e6y96do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21bf/live/6b6ae820-ecff-11f1-acab-11ae6ecdc5c2.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-01T08:52:51+00:00"
+    },
     {
       "id": "bbc-fd7da1a3ee66",
       "title": "NBA plans to invest 10bn euros in European arenas",
@@ -162,19 +188,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-10-20T06:24:13+00:00"
-    },
-    {
-      "id": "bbc-a505df9d56bf",
-      "title": "The Welshman seeking NBA title with Timberwolves",
-      "summary": "British-born assistant coach Tim Lewis is aiming to win the NBA title with the Minnesota Timberwolves after joining Chris Finch's staff.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm3wjz3d1p66o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9224/live/8223a650-c3d9-11f1-a64c-550be9e3c66b.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-19T04:10:35+00:00"
     },
     {
       "id": "bbc-fc2459776751",
