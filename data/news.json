@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T06:17:11.724059+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-04T07:31:50.403585+00:00",
+  "count": 17,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "varzesh3",
@@ -20,19 +20,6 @@
     }
   ],
   "news": [
-    {
-      "id": "isna-bbee3a1acbd1",
-      "title": "صعود یک پله‌ای بسکتبال ایران در رده‌بندی قدرت فیبا",
-      "summary": "تیم ملی بسکتبال ایران پس از پیروزی برابر فیلیپین در پنجره پنجم انتخابی جام جهانی ۲۰۲۷، در جدیدترین رده‌بندی قدرت فدراسیون بین‌المللی بسکتبال (فیبا) یک پله صعود کرد و در جایگاه ششم آسیا قرار گرفت.",
-      "url": "https://www.isna.ir/news/1405091208136/%D8%B5%D8%B9%D9%88%D8%AF-%DB%8C%DA%A9-%D9%BE%D9%84%D9%87-%D8%A7%DB%8C-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%AF%D8%B1-%D8%B1%D8%AF%D9%87-%D8%A8%D9%86%D8%AF%DB%8C-%D9%82%D8%AF%D8%B1%D8%AA-%D9%81%DB%8C%D8%A8%D8%A7",
-      "imageUrl": "https://cdn.isna.ir/d/2026/12/02/4/64078587.jpg",
-      "source": "isna",
-      "sourceName": "ایسنا",
-      "sourceNameEn": "ISNA",
-      "language": "fa",
-      "category": "ورزشی > توپ و تور",
-      "publishedAt": "2026-12-03T05:02:00+00:00"
-    },
     {
       "id": "bbc-a2cc0573f5f2",
       "title": "Knicks fail to confirm if they will visit Trump at White House",
