@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T20:20:20.195325+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-05T06:07:09.312974+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-31fdba074714",
+      "title": "جدال شناخت و انگیزه در آبادان/ کمالوند و نفت بهم رسیدند",
+      "summary": "صنعت نفت آبادان در دیداری حساس از هفته پانزدهم لیگ برتر، شنبه ۱۴ آذر در ورزشگاه تختی میزبان خیبر خرم‌آباد خواهد بود؛ مسابقه‌ای که برای شاگردان پورموسوی در نفت از اهمیت ویژه‌ای برخوردار است.",
+      "url": "https://www.isna.ir/news/1405091409285/%D8%AC%D8%AF%D8%A7%D9%84-%D8%B4%D9%86%D8%A7%D8%AE%D8%AA-%D9%88-%D8%A7%D9%86%DA%AF%DB%8C%D8%B2%D9%87-%D8%AF%D8%B1-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%DA%A9%D9%85%D8%A7%D9%84%D9%88%D9%86%D8%AF-%D9%88-%D9%86%D9%81%D8%AA-%D8%A8%D9%87%D9%85-%D8%B1%D8%B3%DB%8C%D8%AF%D9%86%D8%AF",
+      "imageUrl": "https://cdn.isna.ir/d/2026/11/28/4/64073092.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "استان‌ها > خوزستان",
+      "publishedAt": "2026-12-05T05:44:26+00:00"
+    },
     {
       "id": "bbc-a2cc0573f5f2",
       "title": "Knicks fail to confirm if they will visit Trump at White House",
