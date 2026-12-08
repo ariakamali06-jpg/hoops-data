@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T01:18:40.914511+00:00",
+  "generatedAt": "2026-12-08T17:41:15.890564+00:00",
   "count": 17,
   "sources": [
     {
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "bbc-3a8c35811ea0",
+      "title": "Trump given NBA championship ring by Knicks owner",
+      "summary": "New York Knicks owner James Dolan gives US President Donald Trump an NBA championship ring after a report that the team's players chose to skip a White House visit.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm4gn0qwzj71o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/20f0/live/2baf9bb0-f2d9-11f1-99a1-253766e7ad8b.png",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-08T07:54:44+00:00"
+    },
     {
       "id": "bbc-a2cc0573f5f2",
       "title": "Knicks fail to confirm if they will visit Trump at White House",
@@ -162,19 +175,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-10-20T10:42:48+00:00"
-    },
-    {
-      "id": "bbc-cdcce2eda03e",
-      "title": "Reese stars as Dream win first WNBA Finals match",
-      "summary": "Atlanta Dream win their first ever game in the WNBA Finals as they beat the Golden State Valkyries 79-65 to level the series at 1-1.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cqe9lr3zr4k1o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b423/live/510c7360-cc4b-11f1-9b08-37acac6be953.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-20T06:24:13+00:00"
     },
     {
       "id": "bbc-fc2459776751",
