@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T19:59:15.635001+00:00",
+  "generatedAt": "2026-12-10T13:05:17.968539+00:00",
   "count": 17,
   "sources": [
     {
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "bbc-229d2fe0f876",
+      "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
+      "summary": "Beasley is accused of altering his performance in some games in exchange for bribes, helping bettors win wagers placed on his play.",
+      "url": "https://www.bbc.co.uk/news/articles/cr62p6v783nno?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78b8/live/9f966740-f3f4-11f1-b8ff-c92a45682c89.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-09T20:57:24+00:00"
+    },
     {
       "id": "bbc-3a8c35811ea0",
       "title": "Trump given NBA championship ring by Knicks owner",
@@ -149,19 +162,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-10-22T20:04:27+00:00"
-    },
-    {
-      "id": "bbc-cbdf35979752",
-      "title": "LeBron James' 76ers beat Knicks on NBA opening night",
-      "summary": "LeBron James scores 14 points on debut for the Philadelphia 76ers as they defeat champions the New York Knicks on the opening night of the NBA season.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/c6vgj4g913wyo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b476/live/2a511110-cd11-11f1-92f9-3b44ce9ad221.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-21T06:34:15+00:00"
     },
     {
       "id": "bbc-4e4ee2c3a9cf",
