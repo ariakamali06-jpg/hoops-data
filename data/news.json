@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T08:54:28.700343+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-12T05:09:07.735112+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-d051dfecca8b",
+      "title": "استقلال رودرروی وریا غفوری/ تراکتور به دنبال نزدیک شدن به صدر",
+      "summary": "سه دیدار معوقه از هفته یازدهم لیگ برتر فوتبال در حالی برگزار می‌شود که استقلال و تراکتور امروز برای کاهش فاصله با صدر جدول به میدان می‌روند و صنعت نفت آبادان نیز روز دوشنبه میزبان گل‌گهر سیرجان خواهد بود.",
+      "url": "https://www.isna.ir/news/1405092114070/%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%B1%D9%88%D8%AF%D8%B1%D8%B1%D9%88%DB%8C-%D9%88%D8%B1%DB%8C%D8%A7-%D8%BA%D9%81%D9%88%D8%B1%DB%8C-%D8%AA%D8%B1%D8%A7%DA%A9%D8%AA%D9%88%D8%B1-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D9%86%D8%B2%D8%AF%DB%8C%DA%A9-%D8%B4%D8%AF%D9%86-%D8%A8%D9%87-%D8%B5%D8%AF%D8%B1",
+      "imageUrl": "https://cdn.isna.ir/d/2024/08/16/4/63138741.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "ورزشی > فوتبال، فوتسال",
+      "publishedAt": "2026-12-12T04:45:00+00:00"
+    },
     {
       "id": "bbc-229d2fe0f876",
       "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
