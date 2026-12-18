@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T03:59:24.044526+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-18T11:59:42.808853+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-b1b969dcfba0",
+      "title": "شکست باتسام مشهد مقابل استقلال در هفته هفتم لیگ برتر بسکتبال",
+      "summary": "تیم باتسام مشهد در هفته هفتم لیگ برتر بسکتبال بانوان در مصاف با استقلال تهران با نتیجه ۸۵ بر ۵۳ بازی را واگذار کرد تا سومین شکست خود در لیگ را متحمل شود.",
+      "url": "https://www.isna.ir/news/1405092718715/%D8%B4%DA%A9%D8%B3%D8%AA-%D8%A8%D8%A7%D8%AA%D8%B3%D8%A7%D9%85-%D9%85%D8%B4%D9%87%D8%AF-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D8%B3%D8%AA%D9%82%D9%84%D8%A7%D9%84-%D8%AF%D8%B1-%D9%87%D9%81%D8%AA%D9%87-%D9%87%D9%81%D8%AA%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84",
+      "imageUrl": "https://cdn.isna.ir/d/off/khorasan/2026/12/18/4/64098248.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "استان‌ها > خراسان رضوی",
+      "publishedAt": "2026-12-18T11:58:52+00:00"
+    },
     {
       "id": "bbc-229d2fe0f876",
       "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
