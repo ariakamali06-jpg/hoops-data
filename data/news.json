@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T03:55:43.263835+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-19T11:30:33.493930+00:00",
+  "count": 17,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "varzesh3",
@@ -20,19 +20,6 @@
     }
   ],
   "news": [
-    {
-      "id": "isna-54a302faf0ce",
-      "title": "تارتار با عبور از تیم سابق به صدر جدول می‌رسد؟",
-      "summary": "هفته شانزدهم لیگ برتر فوتبال ایران امروز با برگزاری دو دیدار به پایان می‌رسد؛ پرسپولیس برای رسیدن به صدر جدول میهمان گل‌گهر است و صنعت نفت آبادان و ذوب‌آهن نیز در دیداری حساس برای بهبود جایگاه خود در پایین جدول به مصاف هم می‌روند.",
-      "url": "https://www.isna.ir/news/1405092818895/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%A8%D8%A7-%D8%B9%D8%A8%D9%88%D8%B1-%D8%A7%D8%B2-%D8%AA%DB%8C%D9%85-%D8%B3%D8%A7%D8%A8%D9%82-%D8%A8%D9%87-%D8%B5%D8%AF%D8%B1-%D8%AC%D8%AF%D9%88%D9%84-%D9%85%DB%8C-%D8%B1%D8%B3%D8%AF",
-      "imageUrl": "https://cdn.isna.ir/d/2026/11/20/4/64063186.jpg",
-      "source": "isna",
-      "sourceName": "ایسنا",
-      "sourceNameEn": "ISNA",
-      "language": "fa",
-      "category": "ورزشی > فوتبال، فوتسال",
-      "publishedAt": "2026-12-19T01:49:26+00:00"
-    },
     {
       "id": "bbc-229d2fe0f876",
       "title": "Former NBA star Malik Beasley pleads guilty in sports betting case",
