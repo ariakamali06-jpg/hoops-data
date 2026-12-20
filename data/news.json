@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T03:44:15.269014+00:00",
+  "generatedAt": "2026-12-20T11:39:57.049172+00:00",
   "count": 18,
   "sources": [
     {
@@ -21,17 +21,30 @@
   ],
   "news": [
     {
-      "id": "isna-f5dd801cff7e",
-      "title": "برگزاری انتخابات بسکتبال و تیروکمان بدون معاون قهرمانی؟",
-      "summary": "در حالی که روز دوشنبه 30 آذرماه مجمع انتخابات فدراسیون تیروکمان برای تعیین ریاست فدراسیون برگزار می‌شود اما هنوز خبری از معرفی معاونت جدید ورزش قهرمانی و حرفه‌ای از سوی وزارت ورزش نیست و مشخص نیست اسبقیان در این مجمع شرکت خواهد کرد یا خیر.",
-      "url": "https://www.isna.ir/news/1405092819442/%D8%A8%D8%B1%DA%AF%D8%B2%D8%A7%D8%B1%DB%8C-%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D9%88-%D8%AA%DB%8C%D8%B1%D9%88%DA%A9%D9%85%D8%A7%D9%86-%D8%A8%D8%AF%D9%88%D9%86-%D9%85%D8%B9%D8%A7%D9%88%D9%86-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C",
-      "imageUrl": "https://cdn.isna.ir/d/2019/11/19/4/61489847.jpg",
+      "id": "isna-328b7c0ec505",
+      "title": "پیروانی نماینده سرمربی نفت آبادان در کمیته نقل و انتقالات زمستانه",
+      "summary": "اعضای کمیته نقل‌وانتقالات صنعت‌نفت آبادان معرفی شدند.",
+      "url": "https://www.isna.ir/news/1405092920191/%D9%BE%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86%D9%87",
+      "imageUrl": "https://cdn.isna.ir/d/2026/12/19/4/64099978.jpg",
       "source": "isna",
       "sourceName": "ایسنا",
       "sourceNameEn": "ISNA",
       "language": "fa",
-      "category": "ورزشی > سایر ورزش‌ها",
-      "publishedAt": "2026-12-20T03:30:00+00:00"
+      "category": "استان‌ها > خوزستان",
+      "publishedAt": "2026-12-20T11:10:49+00:00"
+    },
+    {
+      "id": "bbc-c9dc1f2d7d6d",
+      "title": "Bucks fined $15m for Trent Jr salary cap breach",
+      "summary": "The Milwaukee Bucks are fined $15m (£11.7m) by the NBA for breaching salary cap rules during their signing of Gary Trent Jr last year.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/c6kgg2meyx8do?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a7d/live/87dd7d30-fc57-11f1-9f6d-4559d999607c.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-20T09:50:34+00:00"
     },
     {
       "id": "bbc-229d2fe0f876",
@@ -162,19 +175,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-10-23T06:50:32+00:00"
-    },
-    {
-      "id": "bbc-7fbdf13200dd",
-      "title": "Trump says NBA star LeBron James 'disrespected' US anthem",
-      "summary": "The basketball star recently appeared to be practising a golf swing and basketball shots while the national anthem was performed.",
-      "url": "https://www.bbc.co.uk/news/articles/cv8ezy37rgz6o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fadf/live/e1bf1060-ce40-11f1-a86f-f78305ec9987.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-22T20:04:27+00:00"
     },
     {
       "id": "bbc-4e4ee2c3a9cf",
