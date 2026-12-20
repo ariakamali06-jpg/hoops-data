@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T11:39:57.049172+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-20T16:51:34.770056+00:00",
+  "count": 17,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 1
+      "items": 0
     },
     {
       "source": "varzesh3",
@@ -20,19 +20,6 @@
     }
   ],
   "news": [
-    {
-      "id": "isna-328b7c0ec505",
-      "title": "پیروانی نماینده سرمربی نفت آبادان در کمیته نقل و انتقالات زمستانه",
-      "summary": "اعضای کمیته نقل‌وانتقالات صنعت‌نفت آبادان معرفی شدند.",
-      "url": "https://www.isna.ir/news/1405092920191/%D9%BE%DB%8C%D8%B1%D9%88%D8%A7%D9%86%DB%8C-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%86%D9%81%D8%AA-%D8%A2%D8%A8%D8%A7%D8%AF%D8%A7%D9%86-%D8%AF%D8%B1-%DA%A9%D9%85%DB%8C%D8%AA%D9%87-%D9%86%D9%82%D9%84-%D9%88-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%B2%D9%85%D8%B3%D8%AA%D8%A7%D9%86%D9%87",
-      "imageUrl": "https://cdn.isna.ir/d/2026/12/19/4/64099978.jpg",
-      "source": "isna",
-      "sourceName": "ایسنا",
-      "sourceNameEn": "ISNA",
-      "language": "fa",
-      "category": "استان‌ها > خوزستان",
-      "publishedAt": "2026-12-20T11:10:49+00:00"
-    },
     {
       "id": "bbc-c9dc1f2d7d6d",
       "title": "Bucks fined $15m for Trent Jr salary cap breach",
