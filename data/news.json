@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T22:45:03.557161+00:00",
+  "generatedAt": "2026-12-23T04:51:56.706294+00:00",
   "count": 17,
   "sources": [
     {
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "bbc-4cfc30f973b9",
+      "title": "NBA approves new franchise in Las Vegas",
+      "summary": "The NBA approves a new Las Vegas based franchise after accepting a bid worth a reported $13bn from a group led by Walmart heiress Nancy Walton Laurie and her husband Bill Laurie.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c96a/live/6437cc90-fe60-11f1-8b9c-51a845b9d6e0.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-22T23:50:17+00:00"
+    },
     {
       "id": "bbc-c9dc1f2d7d6d",
       "title": "Bucks fined $15m for Trent Jr salary cap breach",
@@ -136,19 +149,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-11-05T08:39:57+00:00"
-    },
-    {
-      "id": "bbc-8abf0dbeec04",
-      "title": "Valkyries win WNBA title in their second season",
-      "summary": "The Golden State Valkyries win the Women's NBA title by beating Atlanta Dream in the finals decider.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cked34v3zen8o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ed/live/4a8dbd80-d5c6-11f1-ad3b-4728f23fc447.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-11-01T08:16:59+00:00"
     },
     {
       "id": "bbc-3991ccb02307",
