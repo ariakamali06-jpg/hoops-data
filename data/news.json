@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T22:35:37.033689+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-24T04:56:46.207458+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-e2f0984f6e27",
+      "title": "آغاز رقابت تیم آسایشگاه فیاض‌بخش مشهد در لیگ برتر بسکتبال با ویلچر از هفته آینده",
+      "summary": "سرمربی تیم بسکتبال با ویلچر آسایشگاه شهید فیاض‌بخش مشهد گفت: تیم آسایشگاه شهید فیاض‌بخش در گروه «ب» مسابقات قرار گرفته است و در هفته نخست، دهم و یازدهم دی‌ماه میزبان تیم‌های ملی حفاری ایران و استقلال تهران خواهد بود.",
+      "url": "https://www.isna.ir/news/1405100200827/%D8%A2%D8%BA%D8%A7%D8%B2-%D8%B1%D9%82%D8%A7%D8%A8%D8%AA-%D8%AA%DB%8C%D9%85-%D8%A2%D8%B3%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D9%81%DB%8C%D8%A7%D8%B6-%D8%A8%D8%AE%D8%B4-%D9%85%D8%B4%D9%87%D8%AF-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7",
+      "imageUrl": "https://cdn.isna.ir/d/2026/01/02/4/63713124.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "استان‌ها > خراسان رضوی",
+      "publishedAt": "2026-12-23T23:48:00+00:00"
+    },
     {
       "id": "bbc-4cfc30f973b9",
       "title": "NBA approves new Las Vegas franchise worth reported $13bn",
