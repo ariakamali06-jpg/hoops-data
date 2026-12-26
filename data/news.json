@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T04:40:43.108898+00:00",
+  "generatedAt": "2026-12-26T12:28:04.933146+00:00",
   "count": 17,
   "sources": [
     {
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "bbc-b27b75f76ec5",
+      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-26T08:53:15+00:00"
+    },
     {
       "id": "bbc-4cfc30f973b9",
       "title": "NBA approves new Las Vegas franchise worth reported $13bn",
@@ -162,19 +175,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-10-23T06:50:32+00:00"
-    },
-    {
-      "id": "bbc-4e4ee2c3a9cf",
-      "title": "The season has just started - so how does the NBA work?",
-      "summary": "BBC Sport's Ask Me Anything team explains the format of the NBA ahead of the start of the 2026-27 season starting on Tuesday",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/c051mpq4n6mo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f7/live/64899af0-cc6c-11f1-baeb-8d65d4bcd7ab.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-20T10:42:48+00:00"
     },
     {
       "id": "bbc-fc2459776751",
