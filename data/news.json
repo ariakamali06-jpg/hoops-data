@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T04:26:26.426839+00:00",
-  "count": 17,
+  "generatedAt": "2026-12-27T12:41:35.747590+00:00",
+  "count": 18,
   "sources": [
     {
       "source": "isna",
@@ -16,10 +16,23 @@
     {
       "source": "bbc",
       "ok": true,
-      "items": 17
+      "items": 18
     }
   ],
   "news": [
+    {
+      "id": "bbc-17eed3d4b1ca",
+      "title": "The basketball player who has a whole tribe watching him",
+      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7436/live/9023f950-fd25-11f1-adc9-23e6e114da34.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2026-12-27T06:16:51+00:00"
+    },
     {
       "id": "bbc-b27b75f76ec5",
       "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
