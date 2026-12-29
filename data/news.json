@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T15:38:20.051808+00:00",
-  "count": 18,
+  "generatedAt": "2026-12-29T01:30:06.736653+00:00",
+  "count": 19,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 0
+      "items": 1
     },
     {
       "source": "varzesh3",
@@ -20,6 +20,19 @@
     }
   ],
   "news": [
+    {
+      "id": "isna-78bb1c367f7e",
+      "title": "سرمربی مس رفسنجان: با هفته‌ای یک جلسه تمرین نمی‌توان در لیگ برتر بسکتبال رقابت کرد!",
+      "summary": "سرمربی تیم بسکتبال مس رفسنجان با انتقاد از مشکلات زیرساختی و نبود شرایط مناسب برای تمرینات این تیم گفت: چندین هفته است که به دلیل مشکل سالن، بازیکنان ما در هفته تنها یک جلسه تمرین می‌کنند و با چنین شرایطی نمی‌توان انتظار رقابت در سطح لیگ برتر را داشت.",
+      "url": "https://www.isna.ir/news/1405100704151/%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%85%D8%B3-%D8%B1%D9%81%D8%B3%D9%86%D8%AC%D8%A7%D9%86-%D8%A8%D8%A7-%D9%87%D9%81%D8%AA%D9%87-%D8%A7%DB%8C-%DB%8C%DA%A9-%D8%AC%D9%84%D8%B3%D9%87-%D8%AA%D9%85%D8%B1%DB%8C%D9%86-%D9%86%D9%85%DB%8C-%D8%AA%D9%88%D8%A7%D9%86-%D8%AF%D8%B1-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1",
+      "imageUrl": "https://cdn.isna.ir/d/2026/12/28/4/64110683.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "استان‌ها > مازندران",
+      "publishedAt": "2026-12-28T20:13:52+00:00"
+    },
     {
       "id": "bbc-17eed3d4b1ca",
       "title": "The basketball player who has a whole tribe watching him",
