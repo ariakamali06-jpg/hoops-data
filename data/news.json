@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2027-01-01T05:28:17.844970+00:00",
-  "count": 19,
+  "generatedAt": "2027-01-01T14:31:34.432174+00:00",
+  "count": 20,
   "sources": [
     {
       "source": "isna",
       "ok": true,
-      "items": 1
+      "items": 2
     },
     {
       "source": "varzesh3",
@@ -21,17 +21,56 @@
   ],
   "news": [
     {
-      "id": "isna-8ee2cc9b6112",
-      "title": "خداحافظی مسی و رونالدو، قهرمانی اسپانیا و نیکس/ سال ۲۰۲۶ در یک نگاه",
-      "summary": "سال ۲۰۲۶ سال پراتفاقی در دنیای ورزش بود، از المپیک زمستانی ایتالیا و جام جهانی ۴۸ تیمی تا خداحافظی مسی و رونالدو از تیم‌های ملی‌شان و قهرمانی تاریخی نیکس در NBA.",
-      "url": "https://www.isna.ir/news/1405100905407/%D8%AE%D8%AF%D8%A7%D8%AD%D8%A7%D9%81%D8%B8%DB%8C-%D9%85%D8%B3%DB%8C-%D9%88-%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%A7%D8%B3%D9%BE%D8%A7%D9%86%DB%8C%D8%A7-%D9%88-%D9%86%DB%8C%DA%A9%D8%B3-%D8%B3%D8%A7%D9%84-%DB%B2%DB%B0%DB%B2%DB%B6-%D8%AF%D8%B1-%DB%8C%DA%A9",
-      "imageUrl": "https://cdn.isna.ir/d/2026/12/30/4/64112430.jpg",
+      "id": "isna-28f04227de75",
+      "title": "هفته نهم لیگ برتر بسکتبال بانوان؛ باتسام مشهد - فولاد مبارکه سپاهان",
+      "summary": "",
+      "url": "https://www.isna.ir/photo/1405101106737/%D9%87%D9%81%D8%AA%D9%87-%D9%86%D9%87%D9%85-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D8%A8%D8%A7%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%A7%D8%AA%D8%B3%D8%A7%D9%85-%D9%85%D8%B4%D9%87%D8%AF-%D9%81%D9%88%D9%84%D8%A7%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%DA%A9%D9%87",
+      "imageUrl": "https://cdn.isna.ir/d/2027/01/01/4/64115677.jpg",
       "source": "isna",
       "sourceName": "ایسنا",
       "sourceNameEn": "ISNA",
       "language": "fa",
-      "category": "ورزشی > جهان ورزش",
-      "publishedAt": "2027-01-01T03:30:00+00:00"
+      "category": "عکس > خبری",
+      "publishedAt": "2027-01-01T13:45:14+00:00"
+    },
+    {
+      "id": "isna-d6a0a53eecc0",
+      "title": "پایان نیم‌فصل نخست لیگ برتر بسکتبال زنان با بردهای پرامتیاز",
+      "summary": "هفته نهم و پایانی نیم‌فصل نخست لیگ برتر بسکتبال زنان با پیروزی استقلال تهران، پیشرو تهران، نفت آبادان و قهوه باتسام مشهد به پایان رسید.",
+      "url": "https://www.isna.ir/news/1405101106727/%D9%BE%D8%A7%DB%8C%D8%A7%D9%86-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%D9%86%D8%AE%D8%B3%D8%AA-%D9%84%DB%8C%DA%AF-%D8%A8%D8%B1%D8%AA%D8%B1-%D8%A8%D8%B3%DA%A9%D8%AA%D8%A8%D8%A7%D9%84-%D8%B2%D9%86%D8%A7%D9%86-%D8%A8%D8%A7-%D8%A8%D8%B1%D8%AF%D9%87%D8%A7%DB%8C-%D9%BE%D8%B1%D8%A7%D9%85%D8%AA%DB%8C%D8%A7%D8%B2",
+      "imageUrl": "https://cdn.isna.ir/d/2027/01/01/4/64115681.jpg",
+      "source": "isna",
+      "sourceName": "ایسنا",
+      "sourceNameEn": "ISNA",
+      "language": "fa",
+      "category": "ورزشی > ورزش بانوان",
+      "publishedAt": "2027-01-01T13:11:45+00:00"
+    },
+    {
+      "id": "bbc-fb8ff9a3754d",
+      "title": "Basketball coach faces lengthy ban after 'impending violence' threat",
+      "summary": "An Australian basketball coach is facing a potential year-long ban after \"threatening or putting a game official in fear of impending violence\" following an expletive-laden rant at a referee.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cm7006wplwjyo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/efc2/live/e1ad6f50-05c6-11f2-a0fd-d55129ceb920.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2027-01-01T10:32:32+00:00"
+    },
+    {
+      "id": "bbc-6b7833952b49",
+      "title": "Davis joins Warriors with Green among players traded to Wizards",
+      "summary": "Ten-time NBA All-Star Anthony Davis moves to the Golden State Warriors from the Washington Wizards as part of a trade that includes four-time NBA champion Draymond Green.",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cwz00d4850kmo?at_medium=RSS&at_campaign=rss",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9a95/live/f7193230-05c0-11f2-a0fd-d55129ceb920.jpg",
+      "source": "bbc",
+      "sourceName": "بی‌بی‌سی ورزشی",
+      "sourceNameEn": "BBC Sport",
+      "language": "en",
+      "category": "Basketball",
+      "publishedAt": "2027-01-01T09:32:49+00:00"
     },
     {
       "id": "bbc-17eed3d4b1ca",
@@ -175,32 +214,6 @@
       "language": "en",
       "category": "Basketball",
       "publishedAt": "2026-11-17T11:54:07+00:00"
-    },
-    {
-      "id": "bbc-92d644793d9a",
-      "title": "Career-best Wembanyama display seals Spurs win",
-      "summary": "Victor Wembanyama sinks the winning free throw to finish with a career-high 52 points as the San Antonio Spurs beat the Dallas Mavericks 112-111.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cw4g1m6rlvxpo?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bce2/live/1f1633b0-d8f2-11f1-9c68-d767468fa269.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-11-05T08:39:57+00:00"
-    },
-    {
-      "id": "bbc-3991ccb02307",
-      "title": "Boos to cheers - James records biggest career comeback win",
-      "summary": "LeBron James says his home debut was \"everything that I dreamed of and more\" after the Philadelphia 76ers turned boos into cheers by overhauling a 29-point deficit to beat the Cleveland Cavaliers 114-106.",
-      "url": "https://www.bbc.co.uk/sport/basketball/articles/cqn73kr2k284o?at_medium=RSS&at_campaign=rss",
-      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3adf/live/1d1f0390-ceaa-11f1-bbfb-357cf921a5e9.jpg",
-      "source": "bbc",
-      "sourceName": "بی‌بی‌سی ورزشی",
-      "sourceNameEn": "BBC Sport",
-      "language": "en",
-      "category": "Basketball",
-      "publishedAt": "2026-10-23T06:50:32+00:00"
     },
     {
       "id": "bbc-fc2459776751",
